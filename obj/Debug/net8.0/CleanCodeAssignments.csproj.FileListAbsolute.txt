@@ -1,0 +1,14 @@
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.AssemblyInfoInputs.cache
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.AssemblyInfo.cs
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.csproj.CoreCompileInputs.cache
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\bin\Debug\net8.0\CleanCodeAssignments.exe
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\bin\Debug\net8.0\CleanCodeAssignments.deps.json
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\bin\Debug\net8.0\CleanCodeAssignments.runtimeconfig.json
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\bin\Debug\net8.0\CleanCodeAssignments.dll
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\bin\Debug\net8.0\CleanCodeAssignments.pdb
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.dll
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\refint\CleanCodeAssignments.dll
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.pdb
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\CleanCodeAssignments.genruntimeconfig.cache
+C:\Users\deepti.dwivedi\Downloads\CleanCodeAssignments_Project\obj\Debug\net8.0\ref\CleanCodeAssignments.dll
